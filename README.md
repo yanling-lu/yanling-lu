@@ -21,7 +21,7 @@ I'm looking for analyst roles where accurate numbers and clear communication mat
 | [**Slate**](https://github.com/yanling-lu/Slate) | Multi-agent system that builds a market-neutral long/short U.S. equity portfolio | Out-of-sample backtest, Jan 2021 – Aug 2026, no data leakage | Python, factor modelling, LLM agents |
 | [**Ascent**](https://github.com/yanling-lu/Ascent) | AI shopping assistant that recommends shoe size from fit-return data and flags SKUs with quality issues | 🏆 1st place, $6,000 Prize, ALDO Retail Hackathon | Python, AWS Bedrock, tests |
 | [**spark_check**](https://github.com/yanling-lu/spark_check) | Predicts end-of-term student depressive symptoms from a start-of-term survey, deployed with drift monitoring | Ridge R² 0.74, 49% lower RMSE than baseline | Python, scikit-learn, MLflow, FastAPI, Docker |
-| [**mtlverde**](https://github.com/yanling-lu/mtlverde) | Bilingual map of Montréal's free community events with sustainability scores | Built and user-tested over 373 commits | 🏆 Best Large Project, $500 Prize, BUSA 649 Community Project | JavaScript, Python, CI | 
+| [**mtlverde**](https://github.com/yanling-lu/mtlverde) | Bilingual map of Montréal's free community events with sustainability scores | 🏆 Best Large Project, $500 Prize, BUSA 649 Community Project | JavaScript, Python, CI | 
 
 ---
 
