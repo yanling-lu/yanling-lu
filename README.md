@@ -2,6 +2,10 @@
 
 **Data analyst with a CPA background.** I turn financial and business data into decisions, combining audit and fund accounting experience with Python, SQL and machine learning.
 
+Before moving into analytics, I worked in audit at EY and then in fund administration, where I calculated NAVs, ran reconciliations and automated manual workflows. That work taught me where data breaks, why controls matter, and what a finance team actually needs from a report. In McGill's Master of Management in Analytics, I've built on that foundation with NLP pipelines over SEC filings, forecasting and machine learning models, and team projects taken from raw data to a deployed product.
+
+I'm looking for analyst roles where accurate numbers and clear communication matter, especially in banking, asset management and financial services.
+
 - 🎓 Master of Management in Analytics, McGill University (graduating April 2027)
 - 💼 Formerly AVP at Maples Fund Services; Harmonic Fund Services; EY audit (New York and Cayman Islands)
 - 📜 CPA (New York) · CFA Level I passed
@@ -23,10 +27,10 @@
 
 ## Skills
 
-**Analysis:** Python (pandas, scikit-learn), SQL, statistics, forecasting, NLP
-**Visualization:** matplotlib, Excel, PowerBI
-**Tools:** Git, GitHub Actions, Docker, Jupyter, Google Colab
-**Domain:** financial reporting, fund accounting, NAV and reconciliations, audit
+- **Analysis:** Python (pandas, scikit-learn), SQL, statistics, forecasting, NLP
+- **Visualization:** matplotlib, Excel, PowerBI
+- **Tools:** Git, GitHub Actions, Docker, Jupyter, Google Colab
+- **Domain:** financial reporting, fund accounting, NAV and reconciliations, audit
 
 ---
 
